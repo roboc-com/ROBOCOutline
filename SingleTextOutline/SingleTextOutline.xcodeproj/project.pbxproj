@@ -1,0 +1,827 @@
+// !$*UTF8*$!
+{
+	archiveVersion = 1;
+	classes = {
+	};
+	objectVersion = 54;
+	objects = {
+
+/* Begin PBXBuildFile section */
+		B20261108000000000000003 /* OutlineWorkspaceDropDestination.swift in Sources */ = {isa = PBXBuildFile; fileRef = B20261108000000000000004 /* OutlineWorkspaceDropDestination.swift */; };
+		B20261108000000000000001 /* OutlineWorkspaceFileDrop.swift in Sources */ = {isa = PBXBuildFile; fileRef = B20261108000000000000002 /* OutlineWorkspaceFileDrop.swift */; };
+		A20261108000000000000001 /* OutlineWorkspaceDownloads.swift in Sources */ = {isa = PBXBuildFile; fileRef = A20261108000000000000002 /* OutlineWorkspaceDownloads.swift */; };
+		E20261106000000000000003 /* OutlineEditorViewCache.swift in Sources */ = {isa = PBXBuildFile; fileRef = E20261106000000000000004 /* OutlineEditorViewCache.swift */; };
+		E20261106000000000000001 /* OutlinePointerInteraction.swift in Sources */ = {isa = PBXBuildFile; fileRef = E20261106000000000000002 /* OutlinePointerInteraction.swift */; };
+		1DA6A3D0F77445639C19F2A5 /* OutlineDocumentCommand.swift in Sources */ = {isa = PBXBuildFile; fileRef = 6F2A6A2E94204A4F96BC9310 /* OutlineDocumentCommand.swift */; };
+		2283B2E8BE24D25B4C5C0339 /* MarkdownOutlineCodecTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = 42FAFCFEF56F2FF10031B71F /* MarkdownOutlineCodecTests.swift */; };
+		2A474F331C2A3596B8B6BF52 /* OutlineVisibleRow.swift in Sources */ = {isa = PBXBuildFile; fileRef = 3CD5A329EC4410D2E1BBFAE5 /* OutlineVisibleRow.swift */; };
+		2E3DA4AEA14681770471E544 /* OutlineTextDocument.swift in Sources */ = {isa = PBXBuildFile; fileRef = D87A7D1EBDAEDC2ED080E469 /* OutlineTextDocument.swift */; };
+		37902199A9972B0D9571006A /* ProjectionTextMutation.swift in Sources */ = {isa = PBXBuildFile; fileRef = 04F86F258B5597D8CACC4B86 /* ProjectionTextMutation.swift */; };
+		3FDA59A89239DF556070FF91 /* MarkdownOutlineEncoder.swift in Sources */ = {isa = PBXBuildFile; fileRef = F5B5C9B34937C217E180EAE4 /* MarkdownOutlineEncoder.swift */; };
+		57DE7BF598F999B3749C3713 /* Cocoa.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = 75471EE14F45B1DCB877A8F2 /* Cocoa.framework */; };
+		7560CFC2CA684C5278F8D998 /* OutlineTextBlock.swift in Sources */ = {isa = PBXBuildFile; fileRef = 7199F930D0F344018C0A1D24 /* OutlineTextBlock.swift */; };
+		7CEBEDDFB919A2A112ECAF45 /* Cocoa.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = 75471EE14F45B1DCB877A8F2 /* Cocoa.framework */; };
+		88FF053D7465B1B4D1E6B41A /* SingleTextOutlineApp.swift in Sources */ = {isa = PBXBuildFile; fileRef = F231C85EB561D2D420118074 /* SingleTextOutlineApp.swift */; };
+		9BA1BF49FDA40C36146F85EB /* ContentView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 49F0514A06B570D5DD67D03F /* ContentView.swift */; };
+		9BD1D7DBA32DBCD38FB6B4B5 /* OutlineMarkdownDocument.swift in Sources */ = {isa = PBXBuildFile; fileRef = D11A41CCD4ECC0C4132FF2C4 /* OutlineMarkdownDocument.swift */; };
+		A1B2C3D4E5F60718293A4B5C /* OutlineEditorUndoCoordinator.swift in Sources */ = {isa = PBXBuildFile; fileRef = B1C2D3E4F5061728394A5B6C /* OutlineEditorUndoCoordinator.swift */; };
+		A86423B43AE6872F3C0A4DAD /* MarkdownOutlineDecoder.swift in Sources */ = {isa = PBXBuildFile; fileRef = 02EC48B9FCA041E84C4C6DC6 /* MarkdownOutlineDecoder.swift */; };
+		A20261106000000000000001 /* PlainTextDocumentDecoder.swift in Sources */ = {isa = PBXBuildFile; fileRef = A20261106000000000000002 /* PlainTextDocumentDecoder.swift */; };
+		A20261106000000000000003 /* OutlineDocumentImport.swift in Sources */ = {isa = PBXBuildFile; fileRef = A20261106000000000000004 /* OutlineDocumentImport.swift */; };
+		B60CAF8B92B1236C142F453B /* OutlineTextEditorView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 80957237B776965374D09F6D /* OutlineTextEditorView.swift */; };
+		B823ADD42A1602F56205AD51 /* OutlineBlockID.swift in Sources */ = {isa = PBXBuildFile; fileRef = 2D6691DCDBF70734E65941C2 /* OutlineBlockID.swift */; };
+		BC752FAB1B0CFA46E6795254 /* OutlineTextViewProjection.swift in Sources */ = {isa = PBXBuildFile; fileRef = 2B976B8EB1182BCEEF6DF7CD /* OutlineTextViewProjection.swift */; };
+		C0D1E2F30000000000000001 /* OutlineEditorScope.swift in Sources */ = {isa = PBXBuildFile; fileRef = C0D1E2F30000000000000003 /* OutlineEditorScope.swift */; };
+		C0D1E2F30000000000000002 /* HeadingNavigatorView.swift in Sources */ = {isa = PBXBuildFile; fileRef = C0D1E2F30000000000000004 /* HeadingNavigatorView.swift */; };
+		C20260906000000000000001 /* OutlineFoldViewportTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = C20260906000000000000002 /* OutlineFoldViewportTests.swift */; };
+		D61789F3CFB897E61C82C3E2 /* Localizable.xcstrings in Resources */ = {isa = PBXBuildFile; fileRef = 95279C5D48D28255C8388F20 /* Localizable.xcstrings */; };
+		D7BE840E46335A9F65D90D10 /* OutlineProjectionTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = 96890B7D08C972B587DA591B /* OutlineProjectionTests.swift */; };
+		E20260909000000000000001 /* OutlineTextSearch.swift in Sources */ = {isa = PBXBuildFile; fileRef = D20260909000000000000001 /* OutlineTextSearch.swift */; };
+		E20260909000000000000002 /* OutlineSearchRevealState.swift in Sources */ = {isa = PBXBuildFile; fileRef = D20260909000000000000002 /* OutlineSearchRevealState.swift */; };
+		E20260909000000000000003 /* OutlineSearchSession.swift in Sources */ = {isa = PBXBuildFile; fileRef = D20260909000000000000003 /* OutlineSearchSession.swift */; };
+		E20260909000000000000004 /* OutlineSearchFieldView.swift in Sources */ = {isa = PBXBuildFile; fileRef = D20260909000000000000004 /* OutlineSearchFieldView.swift */; };
+		E20260909000000000000005 /* OutlineTextSearchTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = D20260909000000000000005 /* OutlineTextSearchTests.swift */; };
+		E20260909000000000000006 /* OutlineSearchIntegrationTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = D20260909000000000000006 /* OutlineSearchIntegrationTests.swift */; };
+		E288ED9186D948E56336D43F /* OutlineDocumentModel.swift in Sources */ = {isa = PBXBuildFile; fileRef = B5E86B130EE2A204F5A8B40C /* OutlineDocumentModel.swift */; };
+		E674B2AB9E202CF94D01C1F0 /* UTType+SingleTextOutline.swift in Sources */ = {isa = PBXBuildFile; fileRef = B7B86599C2EF08254E0C7AA0 /* UTType+SingleTextOutline.swift */; };
+		E7F8A9B00102030405060708 /* Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = E7F8A9B00102030405060709 /* Assets.xcassets */; };
+		FDD45C303F3C4DD3A27ADC34 /* OutlineEditorSession.swift in Sources */ = {isa = PBXBuildFile; fileRef = 2BBF9864297941D3A1CF6E33 /* OutlineEditorSession.swift */; };
+		C652987B3AD549568FCE6A27 /* OutlineWorkspaceState.swift in Sources */ = {isa = PBXBuildFile; fileRef = 7E1904F99DC14014830888FD /* OutlineWorkspaceState.swift */; };
+		0F823B61DC624A249CA269C1 /* OutlineWorkspaceStorage.swift in Sources */ = {isa = PBXBuildFile; fileRef = 6FEDC6E2BE424DC388F5F51B /* OutlineWorkspaceStorage.swift */; };
+		DA6B641D27434F42BF7B7462 /* OutlineWorkspaceStorageTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = 73B62B25B1984A79918A9575 /* OutlineWorkspaceStorageTests.swift */; };
+		97E84DB9B9A0498889B78374 /* OutlineDocumentSession.swift in Sources */ = {isa = PBXBuildFile; fileRef = F60ABBB55EE44839B60F7067 /* OutlineDocumentSession.swift */; };
+		D451E965A7D04AFF91576FC6 /* OutlineLocalDocumentStore.swift in Sources */ = {isa = PBXBuildFile; fileRef = B9F536E556B6498587353C48 /* OutlineLocalDocumentStore.swift */; };
+		D41932DD08304F2FB328C236 /* OutlineWorkspaceRepository.swift in Sources */ = {isa = PBXBuildFile; fileRef = 0AC33C7E2A7D43909B2A9D7A /* OutlineWorkspaceRepository.swift */; };
+		84BF25C8223A4E9A97B51318 /* OutlineDocumentSessionTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = F2178B8EA3FB49C5A918D2F8 /* OutlineDocumentSessionTests.swift */; };
+		650A52DE9DA04B49947BE141 /* OutlineWorkspaceCommands.swift in Sources */ = {isa = PBXBuildFile; fileRef = 6360B0C786B74741AECEBDCD /* OutlineWorkspaceCommands.swift */; };
+		139FD4E6C3D5415786A1FC6D /* OutlineTabDragRegion.swift in Sources */ = {isa = PBXBuildFile; fileRef = 90F05D5A6A284908A23F0B56 /* OutlineTabDragRegion.swift */; };
+		DB58AB6377B548FABE819E5E /* OutlineVersionHistoryView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 2DF7650B262842539877E624 /* OutlineVersionHistoryView.swift */; };
+		832D9986D9574DFB8D065E08 /* OutlineWorkspaceSidebar.swift in Sources */ = {isa = PBXBuildFile; fileRef = 49F68247FB394456B93B5059 /* OutlineWorkspaceSidebar.swift */; };
+		B1376A1B0ACF4BF28E8EE965 /* OutlineWorkspaceViews.swift in Sources */ = {isa = PBXBuildFile; fileRef = FBBFFF1B315947168F1DA496 /* OutlineWorkspaceViews.swift */; };
+		FC97EED2A44143C8B9637C74 /* OutlineWorkspaceWindowBridge.swift in Sources */ = {isa = PBXBuildFile; fileRef = E718A2D11E0C49E4B3A3687E /* OutlineWorkspaceWindowBridge.swift */; };
+		5D50930EEB0945D09D5D98AC /* OutlineWorkspaceController.swift in Sources */ = {isa = PBXBuildFile; fileRef = 055FE02B95064EDA8900AE20 /* OutlineWorkspaceController.swift */; };
+		51B68D68C67D49999D8554DF /* OutlineWorkspaceFileHistory.swift in Sources */ = {isa = PBXBuildFile; fileRef = 6F951361B0424501936C1703 /* OutlineWorkspaceFileHistory.swift */; };
+		6512AD4306154373A3D7C83C /* OutlineWorkspaceFileOperations.swift in Sources */ = {isa = PBXBuildFile; fileRef = F69DFC2DDEF74559A41D7FE7 /* OutlineWorkspaceFileOperations.swift */; };
+		54CE2C0E91DA4BF58663CC7C /* OutlineWorkspaceLifecycle.swift in Sources */ = {isa = PBXBuildFile; fileRef = 0CA136B25F91488F984139FD /* OutlineWorkspaceLifecycle.swift */; };
+		2746298986CF41C1942609A3 /* OutlineWorkspaceSearch.swift in Sources */ = {isa = PBXBuildFile; fileRef = 4B0230BEFE46437BB3FAAF8C /* OutlineWorkspaceSearch.swift */; };
+		BD7BAEDC42AF4AB887453BE7 /* OutlineWorkspaceDialogs.swift in Sources */ = {isa = PBXBuildFile; fileRef = 94D1418E69004768898966C7 /* OutlineWorkspaceDialogs.swift */; };
+		F5488BB280704140BD2EF6F2 /* OutlineWorkspaceControllerTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = D49364065C904669A50DDE31 /* OutlineWorkspaceControllerTests.swift */; };
+		C09338C934B34E32B9BD44BD /* OutlineSplitPositionKeeper.swift in Sources */ = {isa = PBXBuildFile; fileRef = E3781369A6574FAFB288AC2D /* OutlineSplitPositionKeeper.swift */; };
+		3BCEBCD34E284421944E7AE0 /* OutlineDocumentFilePresenter.swift in Sources */ = {isa = PBXBuildFile; fileRef = B61FAC833D62495699395A70 /* OutlineDocumentFilePresenter.swift */; };
+		191519BCB1844D40A0D4041C /* OutlineWorkspaceDocumentIdentity.swift in Sources */ = {isa = PBXBuildFile; fileRef = AB85519450D944C5A93093CA /* OutlineWorkspaceDocumentIdentity.swift */; };
+		9BEDD663D5B2494B945A16A1 /* OutlineWorkspaceCloudConflicts.swift in Sources */ = {isa = PBXBuildFile; fileRef = 1D2724BF1D4945C5A290ABF6 /* OutlineWorkspaceCloudConflicts.swift */; };
+/* End PBXBuildFile section */
+
+/* Begin PBXContainerItemProxy section */
+		F42FC25E0ACD50807C5BC211 /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = 4E5F1DE424A2B6237B46D6A8 /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = AF943862583C3027B195A059;
+			remoteInfo = SingleTextOutline;
+		};
+/* End PBXContainerItemProxy section */
+
+/* Begin PBXFileReference section */
+		B20261108000000000000004 /* OutlineWorkspaceDropDestination.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = OutlineWorkspaceDropDestination.swift; sourceTree = "<group>"; };
+		B20261108000000000000002 /* OutlineWorkspaceFileDrop.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = OutlineWorkspaceFileDrop.swift; sourceTree = "<group>"; };
+		A20261108000000000000002 /* OutlineWorkspaceDownloads.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = OutlineWorkspaceDownloads.swift; sourceTree = "<group>"; };
+		E20261106000000000000004 /* OutlineEditorViewCache.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = OutlineEditorViewCache.swift; sourceTree = "<group>"; };
+		E20261106000000000000002 /* OutlinePointerInteraction.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = OutlinePointerInteraction.swift; sourceTree = "<group>"; };
+		02EC48B9FCA041E84C4C6DC6 /* MarkdownOutlineDecoder.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; path = MarkdownOutlineDecoder.swift; sourceTree = "<group>"; };
+		A20261106000000000000002 /* PlainTextDocumentDecoder.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = PlainTextDocumentDecoder.swift; sourceTree = "<group>"; };
+		A20261106000000000000004 /* OutlineDocumentImport.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = OutlineDocumentImport.swift; sourceTree = "<group>"; };
+		04F86F258B5597D8CACC4B86 /* ProjectionTextMutation.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; path = ProjectionTextMutation.swift; sourceTree = "<group>"; };
+		2B976B8EB1182BCEEF6DF7CD /* OutlineTextViewProjection.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; path = OutlineTextViewProjection.swift; sourceTree = "<group>"; };
+		2D6691DCDBF70734E65941C2 /* OutlineBlockID.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; path = OutlineBlockID.swift; sourceTree = "<group>"; };
+		3CD5A329EC4410D2E1BBFAE5 /* OutlineVisibleRow.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; path = OutlineVisibleRow.swift; sourceTree = "<group>"; };
+		42FAFCFEF56F2FF10031B71F /* MarkdownOutlineCodecTests.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; path = MarkdownOutlineCodecTests.swift; sourceTree = "<group>"; };
+		49F0514A06B570D5DD67D03F /* ContentView.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; path = ContentView.swift; sourceTree = "<group>"; };
+		6F2A6A2E94204A4F96BC9310 /* OutlineDocumentCommand.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; path = OutlineDocumentCommand.swift; sourceTree = "<group>"; };
+		7199F930D0F344018C0A1D24 /* OutlineTextBlock.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; path = OutlineTextBlock.swift; sourceTree = "<group>"; };
+		75471EE14F45B1DCB877A8F2 /* Cocoa.framework */ = {isa = PBXFileReference; lastKnownFileType = wrapper.framework; name = Cocoa.framework; path = Platforms/MacOSX.platform/Developer/SDKs/MacOSX15.0.sdk/System/Library/Frameworks/Cocoa.framework; sourceTree = DEVELOPER_DIR; };
+		80957237B776965374D09F6D /* OutlineTextEditorView.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; path = OutlineTextEditorView.swift; sourceTree = "<group>"; };
+		894F0806DD0B7430B3DCAC36 /* ROBOC Outline.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = "ROBOC Outline.app"; sourceTree = BUILT_PRODUCTS_DIR; };
+		95279C5D48D28255C8388F20 /* Localizable.xcstrings */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.json.xcstrings; path = Localizable.xcstrings; sourceTree = "<group>"; };
+		95A61D9F4F5D4D6EA5BD5A19 /* Info.plist */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.plist.xml; path = Info.plist; sourceTree = "<group>"; };
+		96890B7D08C972B587DA591B /* OutlineProjectionTests.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; path = OutlineProjectionTests.swift; sourceTree = "<group>"; };
+		A11EA219AC79FAA6ACF45CD2 /* SingleTextOutlineTests.xctest */ = {isa = PBXFileReference; explicitFileType = wrapper.cfbundle; includeInIndex = 0; path = SingleTextOutlineTests.xctest; sourceTree = BUILT_PRODUCTS_DIR; };
+		B1C2D3E4F5061728394A5B6C /* OutlineEditorUndoCoordinator.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; path = OutlineEditorUndoCoordinator.swift; sourceTree = "<group>"; };
+		B5E86B130EE2A204F5A8B40C /* OutlineDocumentModel.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; path = OutlineDocumentModel.swift; sourceTree = "<group>"; };
+		B7B86599C2EF08254E0C7AA0 /* UTType+SingleTextOutline.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; path = "UTType+SingleTextOutline.swift"; sourceTree = "<group>"; };
+		C0D1E2F30000000000000003 /* OutlineEditorScope.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; path = OutlineEditorScope.swift; sourceTree = "<group>"; };
+		C0D1E2F30000000000000004 /* HeadingNavigatorView.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; path = HeadingNavigatorView.swift; sourceTree = "<group>"; };
+		C20260906000000000000002 /* OutlineFoldViewportTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = OutlineFoldViewportTests.swift; sourceTree = "<group>"; };
+		D11A41CCD4ECC0C4132FF2C4 /* OutlineMarkdownDocument.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; path = OutlineMarkdownDocument.swift; sourceTree = "<group>"; };
+		D20260909000000000000001 /* OutlineTextSearch.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = OutlineTextSearch.swift; sourceTree = "<group>"; };
+		D20260909000000000000002 /* OutlineSearchRevealState.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = OutlineSearchRevealState.swift; sourceTree = "<group>"; };
+		D20260909000000000000003 /* OutlineSearchSession.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = OutlineSearchSession.swift; sourceTree = "<group>"; };
+		D20260909000000000000004 /* OutlineSearchFieldView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = OutlineSearchFieldView.swift; sourceTree = "<group>"; };
+		D20260909000000000000005 /* OutlineTextSearchTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = OutlineTextSearchTests.swift; sourceTree = "<group>"; };
+		D20260909000000000000006 /* OutlineSearchIntegrationTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = OutlineSearchIntegrationTests.swift; sourceTree = "<group>"; };
+		D87A7D1EBDAEDC2ED080E469 /* OutlineTextDocument.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; path = OutlineTextDocument.swift; sourceTree = "<group>"; };
+		E7F8A9B00102030405060709 /* Assets.xcassets */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = folder.assetcatalog; path = Assets.xcassets; sourceTree = "<group>"; };
+		F231C85EB561D2D420118074 /* SingleTextOutlineApp.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; path = SingleTextOutlineApp.swift; sourceTree = "<group>"; };
+		F5B5C9B34937C217E180EAE4 /* MarkdownOutlineEncoder.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; path = MarkdownOutlineEncoder.swift; sourceTree = "<group>"; };
+		2BBF9864297941D3A1CF6E33 /* OutlineEditorSession.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = OutlineEditorSession.swift; sourceTree = "<group>"; };
+		7E1904F99DC14014830888FD /* OutlineWorkspaceState.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = OutlineWorkspaceState.swift; sourceTree = "<group>"; };
+		6FEDC6E2BE424DC388F5F51B /* OutlineWorkspaceStorage.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = OutlineWorkspaceStorage.swift; sourceTree = "<group>"; };
+		73B62B25B1984A79918A9575 /* OutlineWorkspaceStorageTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = OutlineWorkspaceStorageTests.swift; sourceTree = "<group>"; };
+		F60ABBB55EE44839B60F7067 /* OutlineDocumentSession.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = OutlineDocumentSession.swift; sourceTree = "<group>"; };
+		B9F536E556B6498587353C48 /* OutlineLocalDocumentStore.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = OutlineLocalDocumentStore.swift; sourceTree = "<group>"; };
+		0AC33C7E2A7D43909B2A9D7A /* OutlineWorkspaceRepository.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = OutlineWorkspaceRepository.swift; sourceTree = "<group>"; };
+		F2178B8EA3FB49C5A918D2F8 /* OutlineDocumentSessionTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = OutlineDocumentSessionTests.swift; sourceTree = "<group>"; };
+		6360B0C786B74741AECEBDCD /* OutlineWorkspaceCommands.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = OutlineWorkspaceCommands.swift; sourceTree = "<group>"; };
+		90F05D5A6A284908A23F0B56 /* OutlineTabDragRegion.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = OutlineTabDragRegion.swift; sourceTree = "<group>"; };
+		2DF7650B262842539877E624 /* OutlineVersionHistoryView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = OutlineVersionHistoryView.swift; sourceTree = "<group>"; };
+		49F68247FB394456B93B5059 /* OutlineWorkspaceSidebar.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = OutlineWorkspaceSidebar.swift; sourceTree = "<group>"; };
+		FBBFFF1B315947168F1DA496 /* OutlineWorkspaceViews.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = OutlineWorkspaceViews.swift; sourceTree = "<group>"; };
+		E718A2D11E0C49E4B3A3687E /* OutlineWorkspaceWindowBridge.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = OutlineWorkspaceWindowBridge.swift; sourceTree = "<group>"; };
+		055FE02B95064EDA8900AE20 /* OutlineWorkspaceController.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = OutlineWorkspaceController.swift; sourceTree = "<group>"; };
+		6F951361B0424501936C1703 /* OutlineWorkspaceFileHistory.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = OutlineWorkspaceFileHistory.swift; sourceTree = "<group>"; };
+		F69DFC2DDEF74559A41D7FE7 /* OutlineWorkspaceFileOperations.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = OutlineWorkspaceFileOperations.swift; sourceTree = "<group>"; };
+		0CA136B25F91488F984139FD /* OutlineWorkspaceLifecycle.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = OutlineWorkspaceLifecycle.swift; sourceTree = "<group>"; };
+		4B0230BEFE46437BB3FAAF8C /* OutlineWorkspaceSearch.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = OutlineWorkspaceSearch.swift; sourceTree = "<group>"; };
+		94D1418E69004768898966C7 /* OutlineWorkspaceDialogs.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = OutlineWorkspaceDialogs.swift; sourceTree = "<group>"; };
+		D49364065C904669A50DDE31 /* OutlineWorkspaceControllerTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = OutlineWorkspaceControllerTests.swift; sourceTree = "<group>"; };
+		E3781369A6574FAFB288AC2D /* OutlineSplitPositionKeeper.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = OutlineSplitPositionKeeper.swift; sourceTree = "<group>"; };
+		B61FAC833D62495699395A70 /* OutlineDocumentFilePresenter.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = OutlineDocumentFilePresenter.swift; sourceTree = "<group>"; };
+		AB85519450D944C5A93093CA /* OutlineWorkspaceDocumentIdentity.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = OutlineWorkspaceDocumentIdentity.swift; sourceTree = "<group>"; };
+		1D2724BF1D4945C5A290ABF6 /* OutlineWorkspaceCloudConflicts.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = OutlineWorkspaceCloudConflicts.swift; sourceTree = "<group>"; };
+/* End PBXFileReference section */
+
+/* Begin PBXFrameworksBuildPhase section */
+		3A7DD0AED08C82ADBF41A710 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				57DE7BF598F999B3749C3713 /* Cocoa.framework in Frameworks */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		9FF8699564F7B6F909AB8234 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				7CEBEDDFB919A2A112ECAF45 /* Cocoa.framework in Frameworks */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXFrameworksBuildPhase section */
+
+/* Begin PBXGroup section */
+		0837BF32F5A2410179F67591 /* Projection */ = {
+			isa = PBXGroup;
+			children = (
+				6F2A6A2E94204A4F96BC9310 /* OutlineDocumentCommand.swift */,
+				2B976B8EB1182BCEEF6DF7CD /* OutlineTextViewProjection.swift */,
+				04F86F258B5597D8CACC4B86 /* ProjectionTextMutation.swift */,
+			);
+			path = Projection;
+			sourceTree = "<group>";
+		};
+		2C7C6FE0267D90778E387332 /* Frameworks */ = {
+			isa = PBXGroup;
+			children = (
+				B9D15F3B3FB70454F2A03F7C /* OS X */,
+			);
+			name = Frameworks;
+			sourceTree = "<group>";
+		};
+		2D4DFDA62ABF49EB77257D93 /* Views */ = {
+			isa = PBXGroup;
+			children = (
+				E3781369A6574FAFB288AC2D /* OutlineSplitPositionKeeper.swift */,
+				E20261106000000000000004 /* OutlineEditorViewCache.swift */,
+				E20261106000000000000002 /* OutlinePointerInteraction.swift */,
+				94D1418E69004768898966C7 /* OutlineWorkspaceDialogs.swift */,
+				E718A2D11E0C49E4B3A3687E /* OutlineWorkspaceWindowBridge.swift */,
+				FBBFFF1B315947168F1DA496 /* OutlineWorkspaceViews.swift */,
+				49F68247FB394456B93B5059 /* OutlineWorkspaceSidebar.swift */,
+				B20261108000000000000002 /* OutlineWorkspaceFileDrop.swift */,
+				2DF7650B262842539877E624 /* OutlineVersionHistoryView.swift */,
+				90F05D5A6A284908A23F0B56 /* OutlineTabDragRegion.swift */,
+				2BBF9864297941D3A1CF6E33 /* OutlineEditorSession.swift */,
+				49F0514A06B570D5DD67D03F /* ContentView.swift */,
+				C0D1E2F30000000000000004 /* HeadingNavigatorView.swift */,
+				B1C2D3E4F5061728394A5B6C /* OutlineEditorUndoCoordinator.swift */,
+				80957237B776965374D09F6D /* OutlineTextEditorView.swift */,
+				D20260909000000000000004 /* OutlineSearchFieldView.swift */,
+			);
+			path = Views;
+			sourceTree = "<group>";
+		};
+		33CF81F6C7109E3A66ED80EA /* SingleTextOutline */ = {
+			isa = PBXGroup;
+			children = (
+				1497DCBC322346E192D35532 /* Workspace */,
+				418D87EE2FE5DC78596214DD /* App */,
+				7926EAD657E1772F0818CF10 /* Codecs */,
+				A19820CD79FBC1A1B2949983 /* Documents */,
+				37CA4748DBBCCCACE62B397D /* Models */,
+				F202609090000000000000001 /* Search */,
+				0837BF32F5A2410179F67591 /* Projection */,
+				983BCD8C58DACE6707564D54 /* Resources */,
+				B8BB2667C2612AB60903CE06 /* Support */,
+				2D4DFDA62ABF49EB77257D93 /* Views */,
+			);
+			path = SingleTextOutline;
+			sourceTree = "<group>";
+		};
+		37CA4748DBBCCCACE62B397D /* Models */ = {
+			isa = PBXGroup;
+			children = (
+				2D6691DCDBF70734E65941C2 /* OutlineBlockID.swift */,
+				B5E86B130EE2A204F5A8B40C /* OutlineDocumentModel.swift */,
+				C0D1E2F30000000000000003 /* OutlineEditorScope.swift */,
+				7199F930D0F344018C0A1D24 /* OutlineTextBlock.swift */,
+				D87A7D1EBDAEDC2ED080E469 /* OutlineTextDocument.swift */,
+				3CD5A329EC4410D2E1BBFAE5 /* OutlineVisibleRow.swift */,
+			);
+			path = Models;
+			sourceTree = "<group>";
+		};
+		418D87EE2FE5DC78596214DD /* App */ = {
+			isa = PBXGroup;
+			children = (
+				6360B0C786B74741AECEBDCD /* OutlineWorkspaceCommands.swift */,
+				F231C85EB561D2D420118074 /* SingleTextOutlineApp.swift */,
+			);
+			path = App;
+			sourceTree = "<group>";
+		};
+		7926EAD657E1772F0818CF10 /* Codecs */ = {
+			isa = PBXGroup;
+			children = (
+				02EC48B9FCA041E84C4C6DC6 /* MarkdownOutlineDecoder.swift */,
+				A20261106000000000000002 /* PlainTextDocumentDecoder.swift */,
+				F5B5C9B34937C217E180EAE4 /* MarkdownOutlineEncoder.swift */,
+			);
+			path = Codecs;
+			sourceTree = "<group>";
+		};
+		93350E87052803B7C13F4450 /* SingleTextOutlineTests */ = {
+			isa = PBXGroup;
+			children = (
+				D49364065C904669A50DDE31 /* OutlineWorkspaceControllerTests.swift */,
+				F2178B8EA3FB49C5A918D2F8 /* OutlineDocumentSessionTests.swift */,
+				73B62B25B1984A79918A9575 /* OutlineWorkspaceStorageTests.swift */,
+				42FAFCFEF56F2FF10031B71F /* MarkdownOutlineCodecTests.swift */,
+				96890B7D08C972B587DA591B /* OutlineProjectionTests.swift */,
+				C20260906000000000000002 /* OutlineFoldViewportTests.swift */,
+				D20260909000000000000006 /* OutlineSearchIntegrationTests.swift */,
+				D20260909000000000000005 /* OutlineTextSearchTests.swift */,
+			);
+			path = SingleTextOutlineTests;
+			sourceTree = "<group>";
+		};
+		983BCD8C58DACE6707564D54 /* Resources */ = {
+			isa = PBXGroup;
+			children = (
+				E7F8A9B00102030405060709 /* Assets.xcassets */,
+				95279C5D48D28255C8388F20 /* Localizable.xcstrings */,
+			);
+			path = Resources;
+			sourceTree = "<group>";
+		};
+		A19820CD79FBC1A1B2949983 /* Documents */ = {
+			isa = PBXGroup;
+			children = (
+				D11A41CCD4ECC0C4132FF2C4 /* OutlineMarkdownDocument.swift */,
+			);
+			path = Documents;
+			sourceTree = "<group>";
+		};
+		B8BB2667C2612AB60903CE06 /* Support */ = {
+			isa = PBXGroup;
+			children = (
+				95A61D9F4F5D4D6EA5BD5A19 /* Info.plist */,
+				B7B86599C2EF08254E0C7AA0 /* UTType+SingleTextOutline.swift */,
+			);
+			path = Support;
+			sourceTree = "<group>";
+		};
+		B9D15F3B3FB70454F2A03F7C /* OS X */ = {
+			isa = PBXGroup;
+			children = (
+				75471EE14F45B1DCB877A8F2 /* Cocoa.framework */,
+			);
+			name = "OS X";
+			sourceTree = "<group>";
+		};
+		C372A64AFE586ECF9D33735B = {
+			isa = PBXGroup;
+			children = (
+				D63364EEAECDE54FE19111AB /* Products */,
+				2C7C6FE0267D90778E387332 /* Frameworks */,
+				33CF81F6C7109E3A66ED80EA /* SingleTextOutline */,
+				93350E87052803B7C13F4450 /* SingleTextOutlineTests */,
+			);
+			sourceTree = "<group>";
+		};
+		D63364EEAECDE54FE19111AB /* Products */ = {
+			isa = PBXGroup;
+			children = (
+				894F0806DD0B7430B3DCAC36 /* ROBOC Outline.app */,
+				A11EA219AC79FAA6ACF45CD2 /* SingleTextOutlineTests.xctest */,
+			);
+			name = Products;
+			sourceTree = "<group>";
+		};
+		F202609090000000000000001 /* Search */ = {
+			isa = PBXGroup;
+			children = (
+				D20260909000000000000001 /* OutlineTextSearch.swift */,
+				D20260909000000000000002 /* OutlineSearchRevealState.swift */,
+				D20260909000000000000003 /* OutlineSearchSession.swift */,
+			);
+			path = Search;
+			sourceTree = "<group>";
+		};
+		1497DCBC322346E192D35532 /* Workspace */ = {
+			isa = PBXGroup;
+			children = (
+				A20261108000000000000002 /* OutlineWorkspaceDownloads.swift */,
+				1D2724BF1D4945C5A290ABF6 /* OutlineWorkspaceCloudConflicts.swift */,
+				AB85519450D944C5A93093CA /* OutlineWorkspaceDocumentIdentity.swift */,
+				B61FAC833D62495699395A70 /* OutlineDocumentFilePresenter.swift */,
+				4B0230BEFE46437BB3FAAF8C /* OutlineWorkspaceSearch.swift */,
+				0CA136B25F91488F984139FD /* OutlineWorkspaceLifecycle.swift */,
+				F69DFC2DDEF74559A41D7FE7 /* OutlineWorkspaceFileOperations.swift */,
+				6F951361B0424501936C1703 /* OutlineWorkspaceFileHistory.swift */,
+				055FE02B95064EDA8900AE20 /* OutlineWorkspaceController.swift */,
+				0AC33C7E2A7D43909B2A9D7A /* OutlineWorkspaceRepository.swift */,
+				B9F536E556B6498587353C48 /* OutlineLocalDocumentStore.swift */,
+				F60ABBB55EE44839B60F7067 /* OutlineDocumentSession.swift */,
+				A20261106000000000000004 /* OutlineDocumentImport.swift */,
+				6FEDC6E2BE424DC388F5F51B /* OutlineWorkspaceStorage.swift */,
+				7E1904F99DC14014830888FD /* OutlineWorkspaceState.swift */,
+				B20261108000000000000004 /* OutlineWorkspaceDropDestination.swift */,
+			);
+			path = Workspace;
+			sourceTree = "<group>";
+		};
+/* End PBXGroup section */
+
+/* Begin PBXNativeTarget section */
+		2723C0D14EF5B2EA0D591616 /* SingleTextOutlineTests */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 9109F63033A02C9FD28E8CF6 /* Build configuration list for PBXNativeTarget "SingleTextOutlineTests" */;
+			buildPhases = (
+				AEAC3B673416C273F7991B7E /* Sources */,
+				3A7DD0AED08C82ADBF41A710 /* Frameworks */,
+				6A672F3EFFDD7CC0FB083A71 /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+				995D1B54880BEB3DB7A51DF8 /* PBXTargetDependency */,
+			);
+			name = SingleTextOutlineTests;
+			productName = SingleTextOutlineTests;
+			productReference = A11EA219AC79FAA6ACF45CD2 /* SingleTextOutlineTests.xctest */;
+			productType = "com.apple.product-type.bundle.unit-test";
+		};
+		AF943862583C3027B195A059 /* SingleTextOutline */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 12F6CAC50FCCAC255BE7938D /* Build configuration list for PBXNativeTarget "SingleTextOutline" */;
+			buildPhases = (
+				52C2D2084D5C98C6EE4426FE /* Sources */,
+				9FF8699564F7B6F909AB8234 /* Frameworks */,
+				F570D58655CCFA8A17623883 /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			name = SingleTextOutline;
+			productName = SingleTextOutline;
+			productReference = 894F0806DD0B7430B3DCAC36 /* ROBOC Outline.app */;
+			productType = "com.apple.product-type.application";
+		};
+/* End PBXNativeTarget section */
+
+/* Begin PBXProject section */
+		4E5F1DE424A2B6237B46D6A8 /* Project object */ = {
+			isa = PBXProject;
+			attributes = {
+				BuildIndependentTargetsInParallel = YES;
+				LastSwiftUpdateCheck = 1600;
+				LastUpgradeCheck = 2700;
+				TargetAttributes = {
+					2723C0D14EF5B2EA0D591616 = {
+						ProvisioningStyle = Automatic;
+					};
+					AF943862583C3027B195A059 = {
+						DevelopmentTeam = XNXD4GN3K7;
+						ProvisioningStyle = Automatic;
+					};
+				};
+			};
+			buildConfigurationList = E15CF9CFB1601F65D3A13B77 /* Build configuration list for PBXProject "SingleTextOutline" */;
+			compatibilityVersion = "Xcode 3.2";
+			developmentRegion = en;
+			hasScannedForEncodings = 0;
+			knownRegions = (
+				en,
+				ja,
+				fr,
+				Base,
+			);
+			mainGroup = C372A64AFE586ECF9D33735B;
+			productRefGroup = D63364EEAECDE54FE19111AB /* Products */;
+			projectDirPath = "";
+			projectRoot = "";
+			targets = (
+				AF943862583C3027B195A059 /* SingleTextOutline */,
+				2723C0D14EF5B2EA0D591616 /* SingleTextOutlineTests */,
+			);
+		};
+/* End PBXProject section */
+
+/* Begin PBXResourcesBuildPhase section */
+		6A672F3EFFDD7CC0FB083A71 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		F570D58655CCFA8A17623883 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				E7F8A9B00102030405060708 /* Assets.xcassets in Resources */,
+				D61789F3CFB897E61C82C3E2 /* Localizable.xcstrings in Resources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXResourcesBuildPhase section */
+
+/* Begin PBXSourcesBuildPhase section */
+		52C2D2084D5C98C6EE4426FE /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				9BEDD663D5B2494B945A16A1 /* OutlineWorkspaceCloudConflicts.swift in Sources */,
+				191519BCB1844D40A0D4041C /* OutlineWorkspaceDocumentIdentity.swift in Sources */,
+				3BCEBCD34E284421944E7AE0 /* OutlineDocumentFilePresenter.swift in Sources */,
+				C09338C934B34E32B9BD44BD /* OutlineSplitPositionKeeper.swift in Sources */,
+				E20261106000000000000003 /* OutlineEditorViewCache.swift in Sources */,
+				E20261106000000000000001 /* OutlinePointerInteraction.swift in Sources */,
+				BD7BAEDC42AF4AB887453BE7 /* OutlineWorkspaceDialogs.swift in Sources */,
+				2746298986CF41C1942609A3 /* OutlineWorkspaceSearch.swift in Sources */,
+				A20261108000000000000001 /* OutlineWorkspaceDownloads.swift in Sources */,
+				54CE2C0E91DA4BF58663CC7C /* OutlineWorkspaceLifecycle.swift in Sources */,
+				6512AD4306154373A3D7C83C /* OutlineWorkspaceFileOperations.swift in Sources */,
+				51B68D68C67D49999D8554DF /* OutlineWorkspaceFileHistory.swift in Sources */,
+				5D50930EEB0945D09D5D98AC /* OutlineWorkspaceController.swift in Sources */,
+				FC97EED2A44143C8B9637C74 /* OutlineWorkspaceWindowBridge.swift in Sources */,
+				B1376A1B0ACF4BF28E8EE965 /* OutlineWorkspaceViews.swift in Sources */,
+				832D9986D9574DFB8D065E08 /* OutlineWorkspaceSidebar.swift in Sources */,
+				B20261108000000000000001 /* OutlineWorkspaceFileDrop.swift in Sources */,
+				DB58AB6377B548FABE819E5E /* OutlineVersionHistoryView.swift in Sources */,
+				139FD4E6C3D5415786A1FC6D /* OutlineTabDragRegion.swift in Sources */,
+				650A52DE9DA04B49947BE141 /* OutlineWorkspaceCommands.swift in Sources */,
+				D41932DD08304F2FB328C236 /* OutlineWorkspaceRepository.swift in Sources */,
+				D451E965A7D04AFF91576FC6 /* OutlineLocalDocumentStore.swift in Sources */,
+				97E84DB9B9A0498889B78374 /* OutlineDocumentSession.swift in Sources */,
+				0F823B61DC624A249CA269C1 /* OutlineWorkspaceStorage.swift in Sources */,
+				C652987B3AD549568FCE6A27 /* OutlineWorkspaceState.swift in Sources */,
+				B20261108000000000000003 /* OutlineWorkspaceDropDestination.swift in Sources */,
+				FDD45C303F3C4DD3A27ADC34 /* OutlineEditorSession.swift in Sources */,
+				88FF053D7465B1B4D1E6B41A /* SingleTextOutlineApp.swift in Sources */,
+				A86423B43AE6872F3C0A4DAD /* MarkdownOutlineDecoder.swift in Sources */,
+				A20261106000000000000001 /* PlainTextDocumentDecoder.swift in Sources */,
+				A20261106000000000000003 /* OutlineDocumentImport.swift in Sources */,
+				3FDA59A89239DF556070FF91 /* MarkdownOutlineEncoder.swift in Sources */,
+				9BD1D7DBA32DBCD38FB6B4B5 /* OutlineMarkdownDocument.swift in Sources */,
+				B823ADD42A1602F56205AD51 /* OutlineBlockID.swift in Sources */,
+				E288ED9186D948E56336D43F /* OutlineDocumentModel.swift in Sources */,
+				C0D1E2F30000000000000001 /* OutlineEditorScope.swift in Sources */,
+				7560CFC2CA684C5278F8D998 /* OutlineTextBlock.swift in Sources */,
+				2E3DA4AEA14681770471E544 /* OutlineTextDocument.swift in Sources */,
+				2A474F331C2A3596B8B6BF52 /* OutlineVisibleRow.swift in Sources */,
+				1DA6A3D0F77445639C19F2A5 /* OutlineDocumentCommand.swift in Sources */,
+				BC752FAB1B0CFA46E6795254 /* OutlineTextViewProjection.swift in Sources */,
+				37902199A9972B0D9571006A /* ProjectionTextMutation.swift in Sources */,
+				E674B2AB9E202CF94D01C1F0 /* UTType+SingleTextOutline.swift in Sources */,
+				9BA1BF49FDA40C36146F85EB /* ContentView.swift in Sources */,
+				C0D1E2F30000000000000002 /* HeadingNavigatorView.swift in Sources */,
+				A1B2C3D4E5F60718293A4B5C /* OutlineEditorUndoCoordinator.swift in Sources */,
+				B60CAF8B92B1236C142F453B /* OutlineTextEditorView.swift in Sources */,
+				E20260909000000000000004 /* OutlineSearchFieldView.swift in Sources */,
+				E20260909000000000000003 /* OutlineSearchSession.swift in Sources */,
+				E20260909000000000000002 /* OutlineSearchRevealState.swift in Sources */,
+				E20260909000000000000001 /* OutlineTextSearch.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		AEAC3B673416C273F7991B7E /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				F5488BB280704140BD2EF6F2 /* OutlineWorkspaceControllerTests.swift in Sources */,
+				84BF25C8223A4E9A97B51318 /* OutlineDocumentSessionTests.swift in Sources */,
+				DA6B641D27434F42BF7B7462 /* OutlineWorkspaceStorageTests.swift in Sources */,
+				2283B2E8BE24D25B4C5C0339 /* MarkdownOutlineCodecTests.swift in Sources */,
+				D7BE840E46335A9F65D90D10 /* OutlineProjectionTests.swift in Sources */,
+				C20260906000000000000001 /* OutlineFoldViewportTests.swift in Sources */,
+				E20260909000000000000006 /* OutlineSearchIntegrationTests.swift in Sources */,
+				E20260909000000000000005 /* OutlineTextSearchTests.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXSourcesBuildPhase section */
+
+/* Begin PBXTargetDependency section */
+		995D1B54880BEB3DB7A51DF8 /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			name = SingleTextOutline;
+			target = AF943862583C3027B195A059 /* SingleTextOutline */;
+			targetProxy = F42FC25E0ACD50807C5BC211 /* PBXContainerItemProxy */;
+		};
+/* End PBXTargetDependency section */
+
+/* Begin XCBuildConfiguration section */
+		0893801ADE1877B10989F37E /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				"CODE_SIGN_IDENTITY[sdk=macosx*]" = "-";
+				CODE_SIGN_STYLE = Automatic;
+				COMBINE_HIDPI_IMAGES = YES;
+				CURRENT_PROJECT_VERSION = 6;
+				DEAD_CODE_STRIPPING = YES;
+				DEVELOPMENT_TEAM = "";
+				CODE_SIGN_ENTITLEMENTS = SingleTextOutline/Support/SingleTextOutline.entitlements;
+				ENABLE_APP_SANDBOX = YES;
+				ENABLE_INCOMING_NETWORK_CONNECTIONS = NO;
+				ENABLE_OUTGOING_NETWORK_CONNECTIONS = NO;
+				ENABLE_PREVIEWS = YES;
+				ENABLE_RESOURCE_ACCESS_AUDIO_INPUT = NO;
+				ENABLE_RESOURCE_ACCESS_BLUETOOTH = NO;
+				ENABLE_RESOURCE_ACCESS_CALENDARS = NO;
+				ENABLE_RESOURCE_ACCESS_CAMERA = NO;
+				ENABLE_RESOURCE_ACCESS_CONTACTS = NO;
+				ENABLE_RESOURCE_ACCESS_LOCATION = NO;
+				ENABLE_RESOURCE_ACCESS_PRINTING = NO;
+				ENABLE_RESOURCE_ACCESS_USB = NO;
+				ENABLE_USER_SELECTED_FILES = readwrite;
+				GENERATE_INFOPLIST_FILE = NO;
+				INFOPLIST_FILE = SingleTextOutline/Support/Info.plist;
+				INFOPLIST_KEY_CFBundleDisplayName = "ROBOC Outline";
+				INFOPLIST_KEY_LSApplicationCategoryType = "public.app-category.business";
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/../Frameworks",
+				);
+				MACOSX_DEPLOYMENT_TARGET = 14.6;
+				MARKETING_VERSION = 1.5;
+				PRODUCT_BUNDLE_IDENTIFIER = com.roboc.apple.RobocOutline.dev;
+				PRODUCT_MODULE_NAME = SingleTextOutline;
+				PRODUCT_NAME = "ROBOC Outline";
+				SDKROOT = macosx;
+				SUPPORTED_PLATFORMS = macosx;
+				SWIFT_VERSION = 5.0;
+			};
+			name = Debug;
+		};
+		160EE7B363AF6252E39C6D08 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				ASSETCATALOG_COMPILER_GENERATE_SWIFT_ASSET_SYMBOL_EXTENSIONS = YES;
+				CLANG_ANALYZER_LOCALIZABILITY_NONLOCALIZED = YES;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++14";
+				CLANG_CXX_LIBRARY = "libc++";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				DEAD_CODE_STRIPPING = YES;
+				DEBUG_INFORMATION_FORMAT = dwarf;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_TESTABILITY = YES;
+				ENABLE_USER_SCRIPT_SANDBOXING = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu11;
+				GCC_DYNAMIC_NO_PIC = NO;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_OPTIMIZATION_LEVEL = 0;
+				GCC_PREPROCESSOR_DEFINITIONS = (
+					"DEBUG=1",
+					"$(inherited)",
+				);
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				MTL_ENABLE_DEBUG_INFO = INCLUDE_SOURCE;
+				MTL_FAST_MATH = YES;
+				ONLY_ACTIVE_ARCH = YES;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				STRING_CATALOG_GENERATE_SYMBOLS = YES;
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = DEBUG;
+				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
+				SWIFT_VERSION = 5.0;
+			};
+			name = Debug;
+		};
+		355FEFF0BB1B244B1B8736BB /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				"CODE_SIGN_IDENTITY[sdk=macosx*]" = "-";
+				CODE_SIGN_STYLE = Automatic;
+				COMBINE_HIDPI_IMAGES = YES;
+				CURRENT_PROJECT_VERSION = 6;
+				DEAD_CODE_STRIPPING = YES;
+				DEVELOPMENT_TEAM = "";
+				CODE_SIGN_ENTITLEMENTS = SingleTextOutline/Support/SingleTextOutline.entitlements;
+				ENABLE_APP_SANDBOX = YES;
+				ENABLE_INCOMING_NETWORK_CONNECTIONS = NO;
+				ENABLE_OUTGOING_NETWORK_CONNECTIONS = NO;
+				ENABLE_PREVIEWS = YES;
+				ENABLE_RESOURCE_ACCESS_AUDIO_INPUT = NO;
+				ENABLE_RESOURCE_ACCESS_BLUETOOTH = NO;
+				ENABLE_RESOURCE_ACCESS_CALENDARS = NO;
+				ENABLE_RESOURCE_ACCESS_CAMERA = NO;
+				ENABLE_RESOURCE_ACCESS_CONTACTS = NO;
+				ENABLE_RESOURCE_ACCESS_LOCATION = NO;
+				ENABLE_RESOURCE_ACCESS_PRINTING = NO;
+				ENABLE_RESOURCE_ACCESS_USB = NO;
+				ENABLE_USER_SELECTED_FILES = readwrite;
+				GENERATE_INFOPLIST_FILE = NO;
+				INFOPLIST_FILE = SingleTextOutline/Support/Info.plist;
+				INFOPLIST_KEY_CFBundleDisplayName = "ROBOC Outline";
+				INFOPLIST_KEY_LSApplicationCategoryType = "public.app-category.business";
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/../Frameworks",
+				);
+				MACOSX_DEPLOYMENT_TARGET = 14.6;
+				MARKETING_VERSION = 1.5;
+				PRODUCT_BUNDLE_IDENTIFIER = com.roboc.apple.RobocOutline;
+				PRODUCT_MODULE_NAME = SingleTextOutline;
+				PRODUCT_NAME = "ROBOC Outline";
+				SDKROOT = macosx;
+				SUPPORTED_PLATFORMS = macosx;
+				SWIFT_VERSION = 5.0;
+			};
+			name = Release;
+		};
+		B0F272F74D0CD09ED736AA4C /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				BUNDLE_LOADER = "$(TEST_HOST)";
+				CODE_SIGN_STYLE = Automatic;
+				DEAD_CODE_STRIPPING = YES;
+				DEVELOPMENT_TEAM = "";
+				GENERATE_INFOPLIST_FILE = YES;
+				MACOSX_DEPLOYMENT_TARGET = 14.6;
+				PRODUCT_BUNDLE_IDENTIFIER = com.roboc.apple.RobocOutline.Tests;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SDKROOT = macosx;
+				SUPPORTED_PLATFORMS = macosx;
+				SWIFT_VERSION = 5.0;
+				TEST_HOST = "$(BUILT_PRODUCTS_DIR)/ROBOC Outline.app/Contents/MacOS/ROBOC Outline";
+			};
+			name = Release;
+		};
+		BF3B4232F3A9FCE9E14A5BCB /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				BUNDLE_LOADER = "$(TEST_HOST)";
+				CODE_SIGN_STYLE = Automatic;
+				DEAD_CODE_STRIPPING = YES;
+				DEVELOPMENT_TEAM = "";
+				GENERATE_INFOPLIST_FILE = YES;
+				MACOSX_DEPLOYMENT_TARGET = 14.6;
+				PRODUCT_BUNDLE_IDENTIFIER = com.roboc.apple.RobocOutline.Tests;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SDKROOT = macosx;
+				SUPPORTED_PLATFORMS = macosx;
+				SWIFT_VERSION = 5.0;
+				TEST_HOST = "$(BUILT_PRODUCTS_DIR)/ROBOC Outline.app/Contents/MacOS/ROBOC Outline";
+			};
+			name = Debug;
+		};
+		DF163F75E12B12B8C3F8EBC6 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				ASSETCATALOG_COMPILER_GENERATE_SWIFT_ASSET_SYMBOL_EXTENSIONS = YES;
+				CLANG_ANALYZER_LOCALIZABILITY_NONLOCALIZED = YES;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++14";
+				CLANG_CXX_LIBRARY = "libc++";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				DEAD_CODE_STRIPPING = YES;
+				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
+				ENABLE_NS_ASSERTIONS = NO;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_USER_SCRIPT_SANDBOXING = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu11;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				MTL_ENABLE_DEBUG_INFO = NO;
+				MTL_FAST_MATH = YES;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				STRING_CATALOG_GENERATE_SYMBOLS = YES;
+				SWIFT_COMPILATION_MODE = wholemodule;
+				SWIFT_OPTIMIZATION_LEVEL = "-O";
+				SWIFT_VERSION = 5.0;
+			};
+			name = Release;
+		};
+/* End XCBuildConfiguration section */
+
+/* Begin XCConfigurationList section */
+		12F6CAC50FCCAC255BE7938D /* Build configuration list for PBXNativeTarget "SingleTextOutline" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				355FEFF0BB1B244B1B8736BB /* Release */,
+				0893801ADE1877B10989F37E /* Debug */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		9109F63033A02C9FD28E8CF6 /* Build configuration list for PBXNativeTarget "SingleTextOutlineTests" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				B0F272F74D0CD09ED736AA4C /* Release */,
+				BF3B4232F3A9FCE9E14A5BCB /* Debug */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		E15CF9CFB1601F65D3A13B77 /* Build configuration list for PBXProject "SingleTextOutline" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				160EE7B363AF6252E39C6D08 /* Debug */,
+				DF163F75E12B12B8C3F8EBC6 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+/* End XCConfigurationList section */
+	};
+	rootObject = 4E5F1DE424A2B6237B46D6A8 /* Project object */;
+}

@@ -1,0 +1,57 @@
+# macOS
+.DS_Store
+.AppleDouble
+.LSOverride
+
+# Xcode user data
+xcuserdata/
+*.xcuserstate
+*.xcscmblueprint
+*.moved-aside
+
+# Xcode-generated self-referencing workspace file
+/SingleTextOutline/SingleTextOutline.xcodeproj/project.xcworkspace/contents.xcworkspacedata
+
+# Xcode build products and archives
+DerivedData/
+build/
+Build/
+*.ipa
+*.dSYM
+*.dSYM.zip
+*.xcarchive
+*.pkg
+
+# Swift Package Manager local build data
+.build/
+.swiftpm/xcode/package.xcworkspace/
+.swiftpm/configuration/
+
+# Playgrounds
+timeline.xctimeline
+playground.xcworkspace/
+
+# Editor and local environment files
+.idea/
+.vscode/
+*.swp
+*.swo
+*~
+
+# Logs
+*.log
+
+# Release credentials and generated fastlane files
+*.p8
+*.p12
+*.pfx
+*.mobileprovision
+*.provisionprofile
+.env
+.env.*
+!.env.example
+.bundle/
+vendor/bundle/
+**/fastlane/report.xml
+**/fastlane/Preview.html
+**/fastlane/README.md
